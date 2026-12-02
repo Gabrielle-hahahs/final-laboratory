@@ -6,8 +6,6 @@ const http = axios.create({
   timeout: 8000,
 })
 
-// Demo adapter: keeps the app functional without a separately hosted API.
-// Replace with a real Axios API endpoint when connecting the MySQL backend.
 http.interceptors.request.use(config => config)
 http.interceptors.response.use(response => response, error => Promise.reject(error))
 
