@@ -60,4 +60,24 @@ export function readStore(key, fallback) {
   } catch { return fallback }
 }
 export function writeStore(key, value) { localStorage.setItem(key, JSON.stringify(value)) }
-export function seedStore() { Object.entries(defaults).forEach(([k,v]) => { if (!localStorage.getItem(k)) writeStore(k,v) }) }
+
+export function seedStore() {
+  Object.entries(defaults).forEach(([k, v]) => {
+    const saved = localStorage.getItem(k);
+
+    if (!saved) {
+      writeStore(k, v);
+    } 
+    else if (k === 'fos_foods') {
+      const existingFoods = JSON.parse(saved);
+      const existingIds = new Set(existingFoods.map(food => food.id));
+
+      const newFoods = v.filter(
+        food => !existingIds.has(food.id)
+      );
+
+      writeStore(k, [...existingFoods, ...newFoods]);
+    }
+  });
+}
+
