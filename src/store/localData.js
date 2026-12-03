@@ -7,21 +7,21 @@ const defaults = {
   // BURGERS
   { id:'f1', name:'Classic Burger', category:'Burgers', price:129, description:'Juicy beef patty, lettuce and house sauce.', emoji:'🍔', available:true },
   { id:'f7', name:'Cheese Burger', category:'Burgers', price:149, description:'Beef patty topped with melted cheddar cheese.', emoji:'🍔', available:true },
-  { id:'f8', name:'Bacon Burger', category:'Burgers', price:179, description:'Beef patty with crispy bacon and special sauce.', emoji:'🥓', available:true },
+  { id:'f8', name:'Bacon Burger', category:'Burgers', price:179, description:'Beef patty with crispy bacon and special sauce.', emoji:'🍔', available:true },
   { id:'f9', name:'Double Patty Burger', category:'Burgers', price:199, description:'Two juicy beef patties with cheese and vegetables.', emoji:'🍔', available:true },
 
   // PIZZA
   { id:'f2', name:'Cheesy Pizza', category:'Pizza', price:249, description:'Loaded with cheese and tomato sauce.', emoji:'🍕', available:true },
   { id:'f10', name:'Pepperoni Pizza', category:'Pizza', price:299, description:'Classic pizza topped with pepperoni and mozzarella.', emoji:'🍕', available:true },
-  { id:'f11', name:'Hawaiian Pizza', category:'Pizza', price:279, description:'Ham, pineapple and melted cheese.', emoji:'🍍', available:true },
+  { id:'f11', name:'Hawaiian Pizza', category:'Pizza', price:279, description:'Ham, pineapple and melted cheese.', emoji:'🍕', available:true },
   { id:'f12', name:'All Meat Pizza', category:'Pizza', price:329, description:'Loaded with different kinds of meat and cheese.', emoji:'🍕', available:true },
 
   // MEALS
-  { id:'f3', name:'Chicken Meal', category:'Meals', price:159, description:'Crispy chicken with rice and gravy.', emoji:'🍗', available:true },
+  { id:'f3', name:'Chicken Inasal Meal', category:'Meals', price:159, description:'Chicken inasal with rice.', emoji:'🍗', available:true },
   { id:'f13', name:'Beef Steak Meal', category:'Meals', price:189, description:'Tender beef steak served with rice.', emoji:'🥩', available:true },
   { id:'f14', name:'Pork BBQ Meal', category:'Meals', price:149, description:'Grilled pork barbecue served with rice.', emoji:'🍖', available:true },
   { id:'f15', name:'Fried Chicken Meal', category:'Meals', price:139, description:'Golden fried chicken with rice and dipping sauce.', emoji:'🍗', available:true },
-  { id:'f16', name:'Sisig Rice Meal', category:'Meals', price:169, description:'Sizzling pork sisig served with steamed rice.', emoji:'🍚', available:true },
+  { id:'f16', name:'Sisig Rice Meal', category:'Meals', price:169, description:'Sizzling pork sisig served with rice.', emoji:'🍚', available:true },
   { id:'f17', name:'Burger Steak Meal', category:'Meals', price:149, description:'Beef patties with mushroom gravy and rice.', emoji:'🍛', available:true },
 
   // DRINKS
@@ -46,7 +46,7 @@ const defaults = {
   // PASTA
   { id:'f28', name:'Spaghetti', category:'Pasta', price:129, description:'Filipino-style spaghetti with sweet sauce.', emoji:'🍝', available:true },
   { id:'f29', name:'Carbonara', category:'Pasta', price:149, description:'Creamy pasta with bacon and cheese.', emoji:'🍝', available:true },
-  { id:'f30', name:'Baked Macaroni', category:'Pasta', price:139, description:'Baked macaroni with creamy cheese sauce.', emoji:'🧀', available:true }
+  { id:'f30', name:'Baked Macaroni', category:'Pasta', price:139, description:'Baked macaroni with creamy cheese sauce.', emoji:'🍝', available:true }
 ],
 
   fos_orders: [],
